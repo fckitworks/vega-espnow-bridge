@@ -1,5 +1,5 @@
 /*
- * Minimal CDC-ACM USB host driver for the Vega MT X CAN tracker.
+ * Minimal CDC-ACM USB host driver for the Vega MT X CAN LTE v5 tracker.
  * Uses the ESP-IDF USB Host Library directly (no external components),
  * filters by VID/PID, supports DTR/RTS, line coding and bulk IN/OUT.
  *

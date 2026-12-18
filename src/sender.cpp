@@ -1,5 +1,5 @@
 /*
- * Vega -> ESP-NOW sender (ESP32-S3, Arduino framework + ESP-IDF USB Host).
+ * Vega MT X CAN LTE v5 -> ESP-NOW sender (ESP32-S3, Arduino framework + ESP-IDF USB Host).
  *
  * Read-only: logs in to the tracker (AUTH), reads CAN decoder map (5500),
  * polls every active decoder's sensor value (CMD_COMMAND subcmd 0x03) and
@@ -437,7 +437,7 @@ void setup()
     Serial.begin(115200);
     delay(200);
     esp_log_level_set("*", ESP_LOG_INFO);
-    ESP_LOGI(TAG, "Vega MT X CAN -> ESP-NOW sender (ESP32-S3)");
+    ESP_LOGI(TAG, "Vega MT X CAN LTE v5 -> ESP-NOW sender (ESP32-S3)");
     ESP_LOGI(TAG, "read-only mode: AUTH + GET 5500 + sensor reads; no writes/CAN scripts");
 
     if (strlen(VEGA_PIN) == 0) {

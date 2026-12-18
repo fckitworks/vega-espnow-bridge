@@ -1,5 +1,5 @@
 /*
- * Read-only Vega MT X CAN protocol client (AUTH + setting/sensor reads).
+ * Read-only Vega MT X CAN LTE v5 protocol client (AUTH + setting/sensor reads).
  * No write (0x02) or CAN-script (0x43) commands exist in this module.
  * Pure C with a transport callback interface (host-testable).
  */
