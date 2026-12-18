@@ -190,6 +190,7 @@ build-флагами, например `-DESPNOW_CHANNEL=6`:
 - `src/vega_frame.c`, `src/vega_protocol.c`, `src/cp1251.c`, `src/link_proto.c` —
   чистый C: фреймы Vega, CRC32, парсер потока, карта `5500`, пакеты ESP-NOW.
 - `test/test_host.c` — хост-тесты без железа.
+- `RANGE_SENSOR.md` — как настроить датчик запаса хода в Vega Configurator.
 - `PITFALLS.md` — подробный список граблей разработки и обходных решений.
 
 ## Проверка без железа
